@@ -7,8 +7,11 @@ import { Mushaf, MushafLines, QuranFont, QuranFontMushaf } from '@/types/QuranRe
 
 export const ITEMS_PER_PAGE = 10;
 
-const STAGING_API_HOST = 'https://staging.quran.com';
-const PRODUCTION_API_HOST = 'https://api.qurancdn.com';
+// Legacy unauthenticated api.qurancdn.com / api.quran.com endpoints are deprecated.
+// Use Quran Foundation APIs (https://apis.quran.foundation) — see
+// https://api-docs.quran.foundation/docs/quickstart/migration/
+const STAGING_API_HOST = 'https://apis-prelive.quran.foundation';
+const PRODUCTION_API_HOST = 'https://apis.quran.foundation';
 
 const API_ROOT_PATH = '/api/qdc';
 

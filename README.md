@@ -1,3 +1,12 @@
+> [!WARNING]
+> **This public repository is archived and no longer maintained.**
+>
+> - **Quran Foundation APIs:** Use `https://apis.quran.foundation` (pre-live: `https://apis-prelive.quran.foundation`). The legacy unauthenticated `api.quran.com` and `api.qurancdn.com` endpoints are **deprecated** — see the [Migration Guide](https://api-docs.quran.foundation/docs/quickstart/migration/).
+> - **API Documentation & Quickstart:** [api-docs.quran.foundation/docs/quickstart](https://api-docs.quran.foundation/docs/quickstart/) ([`llms.txt`](https://api-docs.quran.foundation/llms.txt))
+> - **Get API Credentials:** [Developer Console](https://dev-console.quran.foundation)
+> - **Official SDKs & Starter:** [`@quranjs/api`](https://api-docs.quran.foundation/docs/sdk/javascript/) (JS/TS), [`quran-foundation-api`](https://api-docs.quran.foundation/docs/sdk/python/) (Python), or scaffold a new app with `npx @quranjs/create-app@latest`.
+> - **Quran.com Developers:** [quran.com/developers](https://quran.com/developers)
+
 <!--
 *** Thanks for checking out this Quran.com repo. If you have a suggestion that would
 *** make this better, please fork the repo and create a pull request or simply open
@@ -15,7 +24,7 @@
   <h1 align="center">The Noble Quran</h1>
 
   <p align="center">
-    The official source code repository for Quran.com
+    Archived legacy frontend snapshot for Quran.com
     <br />
     <a href="https://discord.gg/SpEeJ5bWEQ"><strong>Join Quran.com community »</strong></a>
     <br />
